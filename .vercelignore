@@ -1,0 +1,16 @@
+.git
+.vscode
+.venv
+venv
+__pycache__
+*.py[cod]
+*.log
+Notebook.ipynb
+assets/
+baseline_results.csv
+baseline_val_predictions.csv
+tuning_comparison.csv
+X_train_processed.npz
+y_train.csv
+final_gradient_boosting_pipeline.pkl
+preprocessor.pkl

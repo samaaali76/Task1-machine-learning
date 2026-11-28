@@ -1,3 +1,7 @@
 Model,Setting,Parameters,Val MAE,Val RMSE,Val R2
-Gradient Boosting,Default,default parameters,40.39 ± 0.32,56.13 ± 0.54,0.550 ± 0.004
-Gradient Boosting,Tuned,"{'n_estimators': 300, 'max_depth': 5, 'learning_rate': 0.1}",38.85 ± 0.35,54.67 ± 0.53,0.573 ± 0.004
+Linear Regression,Default,default parameters,72.42 ± 1.17,233.14 ± 34.36,0.112 ± 0.027
+Linear Regression,Tuned,{'fit_intercept': False},72.43 ± 1.17,233.14 ± 34.36,0.112 ± 0.027
+Random Forest,Default,default parameters,67.98 ± 0.71,240.05 ± 28.33,0.050 ± 0.045
+Random Forest,Tuned,"{'n_estimators': 100, 'min_samples_split': 20, 'max_depth': 20}",66.75 ± 0.51,232.51 ± 31.36,0.114 ± 0.006
+Gradient Boosting,Default,default parameters,68.13 ± 0.76,234.93 ± 28.74,0.092 ± 0.027
+Gradient Boosting,Tuned,"{'n_estimators': 300, 'max_depth': 5, 'learning_rate': 0.05}",66.62 ± 1.00,239.68 ± 23.11,0.044 ± 0.102
