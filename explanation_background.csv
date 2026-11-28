@@ -1,0 +1,101 @@
+neighbourhood_group,neighbourhood,latitude,longitude,room_type,minimum_nights,number_of_reviews,reviews_per_month,calculated_host_listings_count,availability_365,availability_level
+Manhattan,Midtown,40.76484,-73.98326,Entire home/apt,30,0,0.0,121,348,High
+Brooklyn,Bushwick,40.6883,-73.91383,Private room,5,5,0.2,3,0,Low
+Queens,Astoria,40.76326,-73.92569,Entire home/apt,3,3,0.09,2,0,Low
+Bronx,Fordham,40.86294,-73.89242,Entire home/apt,2,0,0.0,8,343,High
+Manhattan,Harlem,40.81462,-73.95047,Entire home/apt,6,2,0.1,1,31,Low
+Brooklyn,Red Hook,40.67685,-74.00581,Entire home/apt,3,162,2.15,1,300,High
+Manhattan,Harlem,40.82771,-73.9499,Private room,4,2,0.25,2,0,Low
+Brooklyn,Williamsburg,40.7196,-73.95956,Entire home/apt,3,4,0.11,2,0,Low
+Manhattan,Midtown,40.75371,-73.96515,Entire home/apt,28,0,0.0,49,251,High
+Manhattan,Chelsea,40.74994,-73.99612,Entire home/apt,75,13,0.23,19,245,High
+Brooklyn,Bushwick,40.69876,-73.93687,Private room,6,8,0.34,3,53,Low
+Manhattan,Upper East Side,40.77995,-73.96056,Entire home/apt,21,1,0.16,1,88,Low
+Manhattan,Chelsea,40.74057,-73.99908,Entire home/apt,5,0,0.0,1,0,Low
+Queens,Flushing,40.75966,-73.81469,Private room,1,11,3.79,6,126,Medium
+Queens,Jackson Heights,40.75251,-73.8898,Entire home/apt,7,2,0.05,1,0,Low
+Brooklyn,Park Slope,40.67158,-73.97472,Private room,1,73,2.69,1,166,Medium
+Brooklyn,Bushwick,40.6882,-73.90598,Private room,2,18,0.42,1,0,Low
+Manhattan,East Village,40.72213,-73.98236,Entire home/apt,3,27,2.11,1,19,Low
+Brooklyn,Bushwick,40.70827,-73.92264,Entire home/apt,2,47,0.88,2,345,High
+Queens,Ditmars Steinway,40.77689,-73.9073,Private room,1,3,2.43,2,363,High
+Brooklyn,East Flatbush,40.63571,-73.92398,Private room,5,1,0.39,1,0,Low
+Brooklyn,Fort Greene,40.6888,-73.97635,Entire home/apt,2,1,0.03,1,0,Low
+Manhattan,Theater District,40.76063,-73.98577,Entire home/apt,30,0,0.0,121,363,High
+Manhattan,Chelsea,40.74635,-73.99604,Entire home/apt,3,28,0.5,1,128,Medium
+Brooklyn,Bedford-Stuyvesant,40.69422,-73.93232,Entire home/apt,2,10,4.17,1,38,Low
+Queens,Maspeth,40.73529,-73.90219,Private room,4,0,0.0,3,0,Low
+Manhattan,Upper East Side,40.77713,-73.95096,Private room,30,1,0.14,1,236,High
+Brooklyn,East Flatbush,40.65214,-73.95159,Private room,1,15,5.56,5,77,Low
+Manhattan,Upper East Side,40.77883,-73.95205,Entire home/apt,1,5,0.16,1,0,Low
+Manhattan,East Village,40.72777,-73.99005,Entire home/apt,5,26,0.58,1,0,Low
+Manhattan,Gramercy,40.73433,-73.98371,Private room,5,0,0.0,1,0,Low
+Manhattan,Hell's Kitchen,40.76525,-73.98953,Entire home/apt,5,55,1.09,1,34,Low
+Queens,Rosedale,40.65439,-73.73185,Entire home/apt,2,45,1.7,1,360,High
+Queens,Rockaway Beach,40.58615,-73.81245,Private room,27,13,0.13,1,335,High
+Manhattan,Upper West Side,40.7965,-73.96179,Private room,2,165,3.56,1,105,Medium
+Queens,Ridgewood,40.70527,-73.90083,Private room,2,22,1.92,1,16,Low
+Brooklyn,Williamsburg,40.70497,-73.9375,Private room,5,0,0.0,1,15,Low
+Queens,Astoria,40.76001,-73.92313,Private room,1,1,0.47,1,125,Medium
+Manhattan,Harlem,40.79967,-73.95444,Private room,3,70,1.38,1,117,Medium
+Brooklyn,Bedford-Stuyvesant,40.68931,-73.93131,Private room,3,9,1.79,4,126,Medium
+Brooklyn,Flatbush,40.6483,-73.9644,Private room,1,8,0.1,1,283,High
+Manhattan,Harlem,40.79998,-73.95633,Entire home/apt,3,18,0.97,1,20,Low
+Brooklyn,Bedford-Stuyvesant,40.68773,-73.9452,Private room,1,0,0.0,1,220,High
+Queens,East Elmhurst,40.76091,-73.88686,Private room,2,11,3.67,2,294,High
+Brooklyn,Williamsburg,40.71988,-73.95616,Entire home/apt,90,4,0.05,1,250,High
+Brooklyn,Crown Heights,40.67375,-73.91242,Private room,30,5,0.93,2,0,Low
+Brooklyn,Park Slope,40.67188,-73.97533,Entire home/apt,5,6,0.08,1,31,Low
+Brooklyn,Bedford-Stuyvesant,40.68037,-73.94775,Entire home/apt,1,95,7.94,3,243,High
+Brooklyn,Williamsburg,40.71064,-73.96497,Private room,2,0,0.0,1,0,Low
+Manhattan,Washington Heights,40.83071,-73.94093,Entire home/apt,5,0,0.0,1,0,Low
+Manhattan,West Village,40.73076,-74.00162,Entire home/apt,5,13,0.61,1,50,Low
+Brooklyn,Bushwick,40.70273,-73.92724,Private room,5,1,0.03,1,0,Low
+Queens,East Elmhurst,40.76245,-73.87938,Private room,1,239,8.58,2,361,High
+Manhattan,Hell's Kitchen,40.7645,-73.99314,Entire home/apt,4,36,0.57,1,248,High
+Manhattan,East Village,40.72705,-73.98787,Entire home/apt,2,70,1.84,4,307,High
+Brooklyn,Bushwick,40.69029,-73.90623,Shared room,1,3,0.18,1,0,Low
+Brooklyn,Bedford-Stuyvesant,40.6882,-73.94645,Entire home/apt,5,3,0.04,1,0,Low
+Brooklyn,Park Slope,40.67683,-73.97617,Entire home/apt,2,83,1.48,1,253,High
+Brooklyn,Sunset Park,40.65657,-74.00358,Private room,1,23,0.73,4,325,High
+Brooklyn,Bedford-Stuyvesant,40.68226,-73.95473,Entire home/apt,30,31,0.33,1,218,High
+Manhattan,Hell's Kitchen,40.76169,-73.9907,Entire home/apt,1,5,5.0,1,26,Low
+Manhattan,Midtown,40.7604,-73.9741,Entire home/apt,2,20,0.53,2,268,High
+Manhattan,Lower East Side,40.70991,-73.98835,Shared room,14,1,0.21,28,320,High
+Brooklyn,Bushwick,40.69367,-73.90756,Entire home/apt,2,41,2.78,3,0,Low
+Manhattan,Hell's Kitchen,40.76028,-73.99665,Entire home/apt,3,3,3.0,1,102,Medium
+Manhattan,Chinatown,40.71385,-73.99711,Private room,1,3,0.08,1,0,Low
+Brooklyn,Bedford-Stuyvesant,40.69564,-73.93335,Private room,10,0,0.0,1,0,Low
+Manhattan,Hell's Kitchen,40.76444,-73.98592,Entire home/apt,3,12,0.26,1,33,Low
+Manhattan,Midtown,40.75174,-73.97343,Entire home/apt,4,0,0.0,3,4,Low
+Queens,Flushing,40.76671,-73.81935,Entire home/apt,1,8,2.82,4,150,Medium
+Queens,Sunnyside,40.74561,-73.91927,Entire home/apt,3,2,0.07,1,0,Low
+Manhattan,Harlem,40.81713,-73.94217,Private room,3,36,1.76,1,47,Low
+Brooklyn,Greenpoint,40.72729,-73.95138,Entire home/apt,2,0,0.0,1,0,Low
+Brooklyn,Bushwick,40.69451,-73.92213,Entire home/apt,4,10,1.8,1,26,Low
+Brooklyn,Williamsburg,40.7115,-73.95746,Entire home/apt,3,1,0.05,1,0,Low
+Brooklyn,Flatbush,40.64965,-73.96154,Entire home/apt,30,49,0.69,1,342,High
+Brooklyn,Crown Heights,40.67169,-73.95117,Entire home/apt,2,14,0.28,2,0,Low
+Manhattan,Financial District,40.70885,-74.01074,Entire home/apt,30,0,0.0,1,87,Low
+Queens,Long Island City,40.75627,-73.9211,Entire home/apt,30,24,0.25,8,358,High
+Brooklyn,Vinegar Hill,40.69891,-73.98473,Entire home/apt,360,0,0.0,1,365,High
+Staten Island,Midland Beach,40.57509,-74.09606,Entire home/apt,4,20,1.05,1,358,High
+Manhattan,Hell's Kitchen,40.75383,-73.99733,Shared room,4,0,0.0,1,0,Low
+Manhattan,Harlem,40.81144,-73.94386,Private room,3,0,0.0,3,244,High
+Manhattan,Tribeca,40.7118,-74.0083,Entire home/apt,30,1,0.09,1,328,High
+Manhattan,Greenwich Village,40.73046,-73.99562,Entire home/apt,1,0,0.0,1,0,Low
+Brooklyn,Prospect-Lefferts Gardens,40.65703,-73.95964,Entire home/apt,1,2,0.04,1,0,Low
+Brooklyn,Prospect Heights,40.67575,-73.96546,Private room,1,5,0.14,1,0,Low
+Queens,College Point,40.79427,-73.84726,Entire home/apt,7,13,0.73,1,0,Low
+Brooklyn,Clinton Hill,40.68215,-73.96526,Entire home/apt,3,15,1.99,1,43,Low
+Queens,Jamaica,40.70262,-73.81579,Private room,1,0,0.0,18,355,High
+Manhattan,East Harlem,40.79995,-73.94121,Private room,5,16,0.68,6,15,Low
+Brooklyn,Williamsburg,40.71967,-73.96001,Entire home/apt,2,6,0.27,1,4,Low
+Manhattan,East Village,40.72117,-73.98126,Private room,25,0,0.0,1,0,Low
+Manhattan,Lower East Side,40.72141,-73.98855,Entire home/apt,2,5,0.2,1,0,Low
+Brooklyn,Bushwick,40.69504,-73.93061,Private room,2,13,1.83,2,11,Low
+Manhattan,Upper East Side,40.77795,-73.94653,Entire home/apt,3,30,1.62,1,265,High
+Manhattan,Hell's Kitchen,40.76124,-74.00059,Entire home/apt,15,1,0.38,1,179,Medium
+Manhattan,Upper West Side,40.79821,-73.96058,Private room,2,33,4.88,4,114,Medium
+Manhattan,Financial District,40.70762,-74.01105,Entire home/apt,2,3,0.74,327,310,High
+Brooklyn,Williamsburg,40.71361,-73.95703,Entire home/apt,2,5,1.61,1,7,Low

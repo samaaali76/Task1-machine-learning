@@ -1,0 +1,237 @@
+Feature,Mean Absolute SHAP
+cat__room_type_Entire home/apt,57.80526245391548
+num__longitude,33.510400302197404
+num__latitude,32.243242501340774
+num__availability_365,30.7653763585967
+num__minimum_nights,16.743805540735956
+num__reviews_per_month,14.13581052469638
+cat__neighbourhood_Greenwich Village,11.619409324512876
+num__calculated_host_listings_count,11.37602543865621
+cat__neighbourhood_group_Manhattan,10.586411107350811
+cat__neighbourhood_Williamsburg,8.97775155066308
+cat__neighbourhood_Upper West Side,8.714292154663802
+cat__neighbourhood_Tribeca,6.923754115663157
+num__number_of_reviews,5.849422861644053
+cat__neighbourhood_Battery Park City,4.610363419540723
+cat__neighbourhood_Midtown,3.717803680462887
+cat__room_type_Private room,3.302820894848183
+cat__neighbourhood_Upper East Side,3.2273063158743747
+cat__neighbourhood_Park Slope,1.9495915420096064
+cat__neighbourhood_Harlem,1.6301463222644623
+cat__neighbourhood_Astoria,1.4955838331590086
+cat__neighbourhood_Theater District,1.4692329888060058
+cat__neighbourhood_Chelsea,0.8770089614325519
+cat__neighbourhood_East Village,0.8540738242207091
+cat__neighbourhood_Hell's Kitchen,0.7448939057522771
+cat__neighbourhood_Lower East Side,0.7355799606045084
+cat__neighbourhood_group_Brooklyn,0.7081672297921657
+cat__neighbourhood_Midland Beach,0.44257894081274657
+cat__neighbourhood_Chinatown,0.42812957887786146
+cat__availability_level_High,0.41794747625937045
+cat__neighbourhood_SoHo,0.3498043074453871
+cat__room_type_Shared room,0.34504518246542043
+cat__neighbourhood_Brighton Beach,0.34230962229296563
+cat__neighbourhood_Prospect Heights,0.31154331790469614
+cat__neighbourhood_Cypress Hills,0.295387465604643
+cat__availability_level_Medium,0.27525856974149754
+cat__neighbourhood_Clinton Hill,0.2672480916872
+cat__neighbourhood_East Flatbush,0.24165200122371308
+cat__neighbourhood_West Village,0.14408413815299687
+cat__availability_level_Low,0.13523211272954938
+cat__neighbourhood_Cobble Hill,0.13394532187295455
+cat__neighbourhood_Flatiron District,0.1283374899789691
+cat__neighbourhood_Greenpoint,0.12639167521260697
+cat__neighbourhood_Rockaway Beach,0.10287698843876485
+cat__neighbourhood_Sunnyside,0.09737218884204828
+cat__neighbourhood_Bedford-Stuyvesant,0.07126060691227513
+cat__neighbourhood_Morningside Heights,0.06575702687042455
+cat__neighbourhood_Gowanus,0.0481035932858785
+cat__neighbourhood_Flushing,0.04436879024785025
+cat__neighbourhood_Bay Ridge,0.04324343370199204
+cat__neighbourhood_Crown Heights,0.042772204651435226
+cat__neighbourhood_East Harlem,0.04168507385080056
+cat__neighbourhood_Gramercy,0.03982640785674252
+cat__neighbourhood_Nolita,0.03914984154899915
+cat__neighbourhood_Roosevelt Island,0.036900422757615646
+cat__neighbourhood_Financial District,0.02356280260247487
+cat__neighbourhood_Long Island City,0.02230842608610789
+cat__neighbourhood_Borough Park,0.018339529305758575
+cat__neighbourhood_Flatbush,0.01591530501743157
+cat__neighbourhood_Red Hook,0.013715381590525367
+cat__neighbourhood_Little Italy,0.013259886235184967
+cat__neighbourhood_Murray Hill,0.009772896229972442
+cat__neighbourhood_Gravesend,0.004354261623198788
+cat__neighbourhood_Sunset Park,0.003738227621714274
+cat__neighbourhood_group_Queens,0.0035777532756328593
+cat__neighbourhood_Carroll Gardens,0.003354507764180501
+cat__neighbourhood_City Island,0.0014070542673269907
+cat__neighbourhood_Fort Greene,0.0009378193060557048
+cat__neighbourhood_Flatlands,0.0009137207428614298
+cat__neighbourhood_Inwood,0.0007577861160039901
+cat__neighbourhood_Briarwood,0.00020714243253072104
+cat__neighbourhood_Boerum Hill,2.4417330821355184e-05
+cat__neighbourhood_Cambria Heights,0.0
+cat__neighbourhood_Castle Hill,0.0
+cat__neighbourhood_Canarsie,0.0
+cat__neighbourhood_Civic Center,0.0
+cat__neighbourhood_Castleton Corners,0.0
+cat__neighbourhood_East New York,0.0
+cat__neighbourhood_East Morrisania,0.0
+cat__neighbourhood_Dyker Heights,0.0
+cat__neighbourhood_Bushwick,0.0
+cat__neighbourhood_Brownsville,0.0
+cat__neighbourhood_Bull's Head,0.0
+cat__neighbourhood_Brooklyn Heights,0.0
+cat__neighbourhood_Bronxdale,0.0
+cat__neighbourhood_Bergen Beach,0.0
+cat__neighbourhood_Breezy Point,0.0
+cat__neighbourhood_Bensonhurst,0.0
+cat__neighbourhood_Baychester,0.0
+cat__neighbourhood_Bayswater,0.0
+cat__neighbourhood_Belle Harbor,0.0
+cat__neighbourhood_Bellerose,0.0
+cat__neighbourhood_Belmont,0.0
+cat__neighbourhood_Allerton,0.0
+cat__neighbourhood_Arden Heights,0.0
+cat__neighbourhood_Arrochar,0.0
+cat__neighbourhood_Arverne,0.0
+cat__neighbourhood_Bay Terrace,0.0
+cat__neighbourhood_Bayside,0.0
+cat__neighbourhood_Bath Beach,0.0
+cat__neighbourhood_Concord,0.0
+cat__neighbourhood_Concourse Village,0.0
+cat__neighbourhood_Concourse,0.0
+cat__neighbourhood_Co-op City,0.0
+cat__neighbourhood_Clason Point,0.0
+cat__neighbourhood_Clifton,0.0
+cat__neighbourhood_Claremont Village,0.0
+cat__neighbourhood_group_Staten Island,0.0
+cat__neighbourhood_group_Bronx,0.0
+cat__neighbourhood_Highbridge,0.0
+cat__neighbourhood_Grymes Hill,0.0
+cat__neighbourhood_Great Kills,0.0
+cat__neighbourhood_Fort Wadsworth,0.0
+cat__neighbourhood_Glendale,0.0
+cat__neighbourhood_Fresh Meadows,0.0
+cat__neighbourhood_Graniteville,0.0
+cat__neighbourhood_Grant City,0.0
+cat__neighbourhood_Fort Hamilton,0.0
+cat__neighbourhood_Far Rockaway,0.0
+cat__neighbourhood_Emerson Hill,0.0
+cat__neighbourhood_Eltingville,0.0
+cat__neighbourhood_Elmhurst,0.0
+cat__neighbourhood_Edgemere,0.0
+cat__neighbourhood_Fordham,0.0
+cat__neighbourhood_Forest Hills,0.0
+cat__neighbourhood_Edenwald,0.0
+cat__neighbourhood_Eastchester,0.0
+cat__neighbourhood_Fieldston,0.0
+cat__neighbourhood_Columbia St,0.0
+cat__neighbourhood_College Point,0.0
+cat__neighbourhood_DUMBO,0.0
+cat__neighbourhood_Corona,0.0
+cat__neighbourhood_Coney Island,0.0
+cat__neighbourhood_Douglaston,0.0
+cat__neighbourhood_Dongan Hills,0.0
+cat__neighbourhood_Ditmars Steinway,0.0
+cat__neighbourhood_Downtown Brooklyn,0.0
+cat__neighbourhood_East Elmhurst,0.0
+cat__neighbourhood_Jamaica Estates,0.0
+cat__neighbourhood_Jamaica,0.0
+cat__neighbourhood_Jamaica Hills,0.0
+cat__neighbourhood_Midwood,0.0
+cat__neighbourhood_Middle Village,0.0
+cat__neighbourhood_Maspeth,0.0
+cat__neighbourhood_Melrose,0.0
+cat__neighbourhood_Mariners Harbor,0.0
+cat__neighbourhood_Morrisania,0.0
+cat__neighbourhood_Morris Heights,0.0
+cat__neighbourhood_Mill Basin,0.0
+cat__neighbourhood_Mount Hope,0.0
+cat__neighbourhood_Navy Yard,0.0
+cat__neighbourhood_Neponsit,0.0
+cat__neighbourhood_New Brighton,0.0
+cat__neighbourhood_New Dorp,0.0
+cat__neighbourhood_Mott Haven,0.0
+cat__neighbourhood_Howard Beach,0.0
+cat__neighbourhood_Hollis,0.0
+cat__neighbourhood_Kips Bay,0.0
+cat__neighbourhood_Kingsbridge,0.0
+cat__neighbourhood_Kew Gardens Hills,0.0
+cat__neighbourhood_Kew Gardens,0.0
+cat__neighbourhood_Kensington,0.0
+cat__neighbourhood_Lighthouse Hill,0.0
+cat__neighbourhood_Little Neck,0.0
+cat__neighbourhood_Laurelton,0.0
+cat__neighbourhood_Manhattan Beach,0.0
+cat__neighbourhood_Longwood,0.0
+cat__neighbourhood_Marble Hill,0.0
+cat__neighbourhood_Holliswood,0.0
+cat__neighbourhood_Howland Hook,0.0
+cat__neighbourhood_Huguenot,0.0
+cat__neighbourhood_Hunts Point,0.0
+cat__neighbourhood_Jackson Heights,0.0
+cat__neighbourhood_Queens Village,0.0
+cat__neighbourhood_Prospect-Lefferts Gardens,0.0
+cat__neighbourhood_Prince's Bay,0.0
+cat__neighbourhood_Port Richmond,0.0
+cat__neighbourhood_Pelham Gardens,0.0
+cat__neighbourhood_Port Morris,0.0
+cat__neighbourhood_Pelham Bay,0.0
+cat__neighbourhood_Parkchester,0.0
+cat__neighbourhood_North Riverdale,0.0
+cat__neighbourhood_Ozone Park,0.0
+cat__neighbourhood_Olinville,0.0
+cat__neighbourhood_Oakwood,0.0
+cat__neighbourhood_Norwood,0.0
+cat__neighbourhood_New Dorp Beach,0.0
+cat__neighbourhood_New Springville,0.0
+cat__neighbourhood_NoHo,0.0
+cat__neighbourhood_Morris Park,0.0
+cat__neighbourhood_Mount Eden,0.0
+cat__neighbourhood_Silver Lake,0.0
+cat__neighbourhood_Sea Gate,0.0
+cat__neighbourhood_South Slope,0.0
+cat__neighbourhood_Shore Acres,0.0
+cat__neighbourhood_Sheepshead Bay,0.0
+cat__neighbourhood_Rego Park,0.0
+cat__neighbourhood_Riverdale,0.0
+cat__neighbourhood_Rosebank,0.0
+cat__neighbourhood_Rosedale,0.0
+cat__neighbourhood_Schuylerville,0.0
+cat__neighbourhood_Richmond Hill,0.0
+cat__neighbourhood_Richmondtown,0.0
+cat__neighbourhood_Ridgewood,0.0
+cat__neighbourhood_Randall Manor,0.0
+cat__neighbourhood_Todt Hill,0.0
+cat__neighbourhood_Throgs Neck,0.0
+cat__neighbourhood_Stapleton,0.0
+cat__neighbourhood_Stuyvesant Town,0.0
+cat__neighbourhood_St. George,0.0
+cat__neighbourhood_Springfield Gardens,0.0
+cat__neighbourhood_Spuyten Duyvil,0.0
+cat__neighbourhood_St. Albans,0.0
+cat__neighbourhood_South Ozone Park,0.0
+cat__neighbourhood_South Beach,0.0
+cat__neighbourhood_Soundview,0.0
+cat__neighbourhood_University Heights,0.0
+cat__neighbourhood_Tremont,0.0
+cat__neighbourhood_Two Bridges,0.0
+cat__neighbourhood_Tottenville,0.0
+cat__neighbourhood_Tompkinsville,0.0
+cat__neighbourhood_West Farms,0.0
+cat__neighbourhood_West Brighton,0.0
+cat__neighbourhood_Washington Heights,0.0
+cat__neighbourhood_Wakefield,0.0
+cat__neighbourhood_Van Nest,0.0
+cat__neighbourhood_Vinegar Hill,0.0
+cat__neighbourhood_Unionport,0.0
+cat__neighbourhood_Westchester Square,0.0
+cat__neighbourhood_Woodhaven,0.0
+cat__neighbourhood_Windsor Terrace,0.0
+cat__neighbourhood_Willowbrook,0.0
+cat__neighbourhood_Williamsbridge,0.0
+cat__neighbourhood_Westerleigh,0.0
+cat__neighbourhood_Whitestone,0.0
+cat__neighbourhood_Woodlawn,0.0
+cat__neighbourhood_Woodside,0.0

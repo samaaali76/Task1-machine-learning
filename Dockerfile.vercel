@@ -1,0 +1,23 @@
+FROM python:3.11-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1 \
+    STREAMLIT_SERVER_HEADLESS=true \
+    STREAMLIT_BROWSER_GATHER_USAGE_STATS=false
+
+WORKDIR /app
+
+COPY requirements-deploy.txt ./
+RUN python -m pip install --upgrade pip \
+    && python -m pip install -r requirements-deploy.txt
+
+# Keep the runtime image focused on the files the Streamlit app reads.
+COPY app.py AB_NYC_2019.csv ./
+COPY final_airbnb_price_pipeline.pkl explanation_background.csv ./
+COPY global_shap_importance.csv prediction_error_band.json ./
+COPY X_test_processed.npz y_test.csv ./
+
+EXPOSE 3000
+
+CMD ["sh", "-c", "streamlit run app.py --server.address=0.0.0.0 --server.port=${PORT:-3000}"]
